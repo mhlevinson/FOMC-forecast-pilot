@@ -709,7 +709,7 @@ growth is noticeably above last year’s pace. The four-week moving average of u
 
 
                                             Page 1 of 18
-\u000cOctober 28, 2026                Chairman Warsh’s Press Conference                             FINAL
+October 28, 2026                Chairman Warsh’s Press Conference                             FINAL
 
 
 insurance claims continues to run at the lowest level in generations. So on the employment side
@@ -761,7 +761,7 @@ Since becoming Chairman just five months ago, I’ve been honored to work with F
 
 
                                             Page 2 of 18
-\u000cOctober 28, 2026                Chairman Warsh’s Press Conference                              FINAL
+October 28, 2026                Chairman Warsh’s Press Conference                              FINAL
 
 
 policymakers who are unambiguous in their commitment to stable prices. We’ve made clear our
@@ -813,7 +813,7 @@ questions.
 
 
                                             Page 3 of 18
-\u000cOctober 28, 2026               Chairman Warsh’s Press Conference                             FINAL
+October 28, 2026               Chairman Warsh’s Press Conference                             FINAL
 
 
        COLBY SMITH. Thank you. Colby Smith with the New York Times. There’s been
