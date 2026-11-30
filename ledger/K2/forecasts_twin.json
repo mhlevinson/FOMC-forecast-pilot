@@ -1,0 +1,15 @@
+{
+  "D_twin": {
+    "valid": true,
+    "reason": "ok",
+    "line": "FORECAST|cut50=0.5;cut25=1.2;hold=33.5;hike25=62.0;hike50=2.8",
+    "sum_stated": 100.0,
+    "forecast": {
+      "cut50": 0.5,
+      "cut25": 1.2,
+      "hold": 33.5,
+      "hike25": 62.0,
+      "hike50": 2.8
+    }
+  }
+}
