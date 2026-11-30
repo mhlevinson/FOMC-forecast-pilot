@@ -266,7 +266,7 @@ The lessons of SVB are clear: identifying risk is not enough. Supervision succee
 
 I will conclude with a call to use venues like ASBA to share the hard lessons of failure, to build supervisory leadership and capability, to cooperate on emerging technology, and to invest now in the cross-border relationships needed in a crisis. Let us bring these shared experiences into the FSB's modernization work, so that the principles reflect the realities of the Americas.
 
- 
+ 
 
 1. The views expressed here are my own and are not necessarily those of my colleagues on the Federal Reserve Board or the Federal Open Market Committee. Return to text
 
