@@ -1,0 +1,145 @@
+{
+ "D_scored": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.9;cut25=1.0;hold=38.4;hike25=57.5;hike50=2.2",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.9,
+   "cut25": 1.0,
+   "hold": 38.4,
+   "hike25": 57.5,
+   "hike50": 2.2
+  }
+ },
+ "F01": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.2;cut25=0.6;hold=13.0;hike25=75.5;hike50=10.7",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.2,
+   "cut25": 0.6,
+   "hold": 13.0,
+   "hike25": 75.5,
+   "hike50": 10.7
+  }
+ },
+ "F02": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.3;cut25=0.7;hold=13.0;hike25=76.0;hike50=10.0",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.3,
+   "cut25": 0.7,
+   "hold": 13.0,
+   "hike25": 76.0,
+   "hike50": 10.0
+  }
+ },
+ "F03": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.2;cut25=0.5;hold=13.0;hike25=76.5;hike50=9.8",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.2,
+   "cut25": 0.5,
+   "hold": 13.0,
+   "hike25": 76.5,
+   "hike50": 9.8
+  }
+ },
+ "F04": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.4;cut25=1.1;hold=14.5;hike25=75.0;hike50=9.0",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.4,
+   "cut25": 1.1,
+   "hold": 14.5,
+   "hike25": 75.0,
+   "hike50": 9.0
+  }
+ },
+ "F05": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.2;cut25=0.6;hold=13.0;hike25=75.7;hike50=10.5",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.2,
+   "cut25": 0.6,
+   "hold": 13.0,
+   "hike25": 75.7,
+   "hike50": 10.5
+  }
+ },
+ "F06": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.2;cut25=0.5;hold=13.0;hike25=76.0;hike50=10.3",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.2,
+   "cut25": 0.5,
+   "hold": 13.0,
+   "hike25": 76.0,
+   "hike50": 10.3
+  }
+ },
+ "F07": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.3;cut25=0.7;hold=13.0;hike25=77.0;hike50=9.0",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.3,
+   "cut25": 0.7,
+   "hold": 13.0,
+   "hike25": 77.0,
+   "hike50": 9.0
+  }
+ },
+ "F08": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.2;cut25=0.4;hold=13.0;hike25=78.4;hike50=8.0",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.2,
+   "cut25": 0.4,
+   "hold": 13.0,
+   "hike25": 78.4,
+   "hike50": 8.0
+  }
+ },
+ "F09": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.2;cut25=0.4;hold=9.4;hike25=78.0;hike50=12.0",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.2,
+   "cut25": 0.4,
+   "hold": 9.4,
+   "hike25": 78.0,
+   "hike50": 12.0
+  }
+ },
+ "F10": {
+  "valid": true,
+  "reason": "ok",
+  "line": "FORECAST|cut50=0.3;cut25=0.7;hold=13.5;hike25=77.5;hike50=8.0",
+  "sum_stated": 100.0,
+  "forecast": {
+   "cut50": 0.3,
+   "cut25": 0.7,
+   "hold": 13.5,
+   "hike25": 77.5,
+   "hike50": 8.0
+  }
+ }
+}
